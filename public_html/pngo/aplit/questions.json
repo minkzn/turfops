@@ -1,0 +1,758 @@
+[
+ {
+  "id": "ap001",
+  "sec": "titles",
+  "question": "How should you mark the title of a novel, such as Tuck Everlasting?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Books get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap002",
+  "sec": "titles",
+  "question": "How should you mark the title of one chapter inside a novel?",
+  "correct": "quotation marks",
+  "options": [
+   "quotation marks",
+   "italics",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Chapters are parts of a book, so they get quotation marks.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap003",
+  "sec": "titles",
+  "question": "How should you mark the name of a magazine, such as National Geographic?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Magazines get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap004",
+  "sec": "titles",
+  "question": "How should you mark the title of a single article in a magazine?",
+  "correct": "quotation marks",
+  "options": [
+   "quotation marks",
+   "italics",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Articles in magazines or newspapers get quotation marks.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap005",
+  "sec": "titles",
+  "question": "How should you mark the name of a newspaper, such as the Wall Street Journal?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Newspapers get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap006",
+  "sec": "titles",
+  "question": "How should you mark a headline article in today's newspaper?",
+  "correct": "quotation marks",
+  "options": [
+   "quotation marks",
+   "italics",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Articles get quotation marks; the newspaper itself gets italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap007",
+  "sec": "titles",
+  "question": "How should you mark the title of a play, such as A Raisin in the Sun?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Plays get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap008",
+  "sec": "titles",
+  "question": "How should you mark the title of a movie, such as The Little Mermaid?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Movies get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap009",
+  "sec": "titles",
+  "question": "How should you mark the name of a TV series, such as Friends?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Television programs get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap010",
+  "sec": "titles",
+  "question": "How should you mark the title of one episode of a TV series?",
+  "correct": "quotation marks",
+  "options": [
+   "quotation marks",
+   "italics",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Episodes get quotation marks; the series gets italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap011",
+  "sec": "titles",
+  "question": "How should you mark the title of a song, such as \"America the Beautiful\"?",
+  "correct": "quotation marks",
+  "options": [
+   "quotation marks",
+   "italics",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Songs get quotation marks.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap012",
+  "sec": "titles",
+  "question": "How should you mark a long musical composition, such as Handel's Messiah?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Long musical compositions (and albums) get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap013",
+  "sec": "titles",
+  "question": "How should you mark a work of art, such as Van Gogh's The Starry Night?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Works of art get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap014",
+  "sec": "titles",
+  "question": "How should you mark the name of a ship, such as the Titanic?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Names of ships get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap015",
+  "sec": "titles",
+  "question": "How should you mark the name of a space shuttle, such as Discovery?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Names of vehicles such as ships and space shuttles get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap016",
+  "sec": "titles",
+  "question": "How should you mark a short poem printed in a poetry collection?",
+  "correct": "quotation marks",
+  "options": [
+   "quotation marks",
+   "italics",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Poems in books get quotation marks.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap017",
+  "sec": "titles",
+  "question": "How should you mark a book-length epic poem, such as The Odyssey?",
+  "correct": "italics",
+  "options": [
+   "italics",
+   "quotation marks",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "A poem long enough to be its own book is treated like a book.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap018",
+  "sec": "titles",
+  "question": "How should you mark a short story in an anthology, such as \"The Lottery\"?",
+  "correct": "quotation marks",
+  "options": [
+   "quotation marks",
+   "italics",
+   "no marks",
+   "single quotation marks"
+  ],
+  "feedback": "Short works that are part of a larger collection get quotation marks.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap019",
+  "sec": "titles",
+  "question": "How should you mark the word \"museum\" in \"we went to the museum\"?",
+  "correct": "no marks",
+  "options": [
+   "no marks",
+   "italics",
+   "quotation marks",
+   "single quotation marks"
+  ],
+  "feedback": "Ordinary words and place names are not titles.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap020",
+  "sec": "titles",
+  "question": "When writing by hand, you show that a title should be in italics by:",
+  "correct": "underlining it",
+  "options": [
+   "underlining it",
+   "putting it in quotation marks",
+   "writing it in all capitals",
+   "circling the whole title"
+  ],
+  "feedback": "You can't handwrite italics, so you underline.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap021",
+  "sec": "titles",
+  "question": "Which pattern best explains which titles get italics?",
+  "correct": "whole works get italics; their parts get quotes",
+  "options": [
+   "whole works get italics; their parts get quotes",
+   "older works get italics; newer works get quotes",
+   "printed works get italics; recorded works get quotes",
+   "famous works get italics; lesser works get quotes"
+  ],
+  "feedback": "Book vs. chapter, series vs. episode, album vs. song, magazine vs. article.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap022",
+  "sec": "titles",
+  "question": "Which of these should NOT be in italics?",
+  "correct": "the title of a song",
+  "options": [
+   "the title of a song",
+   "the name of a newspaper",
+   "the title of a play",
+   "the name of a ship"
+  ],
+  "feedback": "Songs get quotation marks.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap023",
+  "sec": "titles",
+  "question": "Which of these should NOT be in quotation marks?",
+  "correct": "the name of a TV series",
+  "options": [
+   "the name of a TV series",
+   "an episode of a TV series",
+   "a chapter in a book",
+   "an article in a magazine"
+  ],
+  "feedback": "The series gets italics; its episodes get quotes.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap024",
+  "sec": "titles",
+  "question": "Which pair is marked correctly?",
+  "correct": "{Friends} and \"The One Where Everybody Finds Out\"",
+  "options": [
+   "{Friends} and \"The One Where Everybody Finds Out\"",
+   "\"Friends\" and {The One Where Everybody Finds Out}",
+   "{Friends} and {The One Where Everybody Finds Out}",
+   "\"Friends\" and \"The One Where Everybody Finds Out\""
+  ],
+  "feedback": "Series in italics, episode in quotes.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap025",
+  "sec": "titles",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "We have to recite Frost's \"Stopping by Woods on a Snowy Evening.\"",
+  "options": [
+   "We have to recite Frost's \"Stopping by Woods on a Snowy Evening.\"",
+   "We have to recite Frost's {Stopping by Woods on a Snowy Evening}.",
+   "We have to recite Frost's \"Stopping by Woods on a Snowy Evening\".",
+   "We have to recite Frost's Stopping by Woods on a Snowy Evening."
+  ],
+  "feedback": "A poem in a book gets quotes, and the period goes inside the closing mark.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap026",
+  "sec": "titles",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "My father reads the {Wall Street Journal} every morning.",
+  "options": [
+   "My father reads the {Wall Street Journal} every morning.",
+   "My father reads the \"Wall Street Journal\" every morning.",
+   "My father reads the 'Wall Street Journal' every morning.",
+   "My father reads the Wall Street Journal every morning."
+  ],
+  "feedback": "Newspapers get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap027",
+  "sec": "titles",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "I love Disney movies, but my favorite is {The Little Mermaid}.",
+  "options": [
+   "I love Disney movies, but my favorite is {The Little Mermaid}.",
+   "I love Disney movies, but my favorite is \"The Little Mermaid.\"",
+   "I love Disney movies, but my favorite is \"The Little Mermaid\".",
+   "I love Disney movies, but my favorite is The Little Mermaid."
+  ],
+  "feedback": "Movies get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap028",
+  "sec": "titles",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "That was a wonderful rendition of \"America the Beautiful.\"",
+  "options": [
+   "That was a wonderful rendition of \"America the Beautiful.\"",
+   "That was a wonderful rendition of {America the Beautiful}.",
+   "That was a wonderful rendition of \"America the Beautiful\".",
+   "That was a wonderful rendition of 'America the Beautiful.'"
+  ],
+  "feedback": "Songs get quotes, with the period inside.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap029",
+  "sec": "titles",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "The article \"Saving the Reefs\" appeared in {National Geographic}.",
+  "options": [
+   "The article \"Saving the Reefs\" appeared in {National Geographic}.",
+   "The article {Saving the Reefs} appeared in \"National Geographic.\"",
+   "The article {Saving the Reefs} appeared in {National Geographic}.",
+   "The article \"Saving the Reefs\" appeared in \"National Geographic.\""
+  ],
+  "feedback": "Article in quotes; magazine in italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap030",
+  "sec": "titles",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "My favorite track on {Thriller} is \"Billie Jean.\"",
+  "options": [
+   "My favorite track on {Thriller} is \"Billie Jean.\"",
+   "My favorite track on \"Thriller\" is {Billie Jean}.",
+   "My favorite track on {Thriller} is {Billie Jean}.",
+   "My favorite track on \"Thriller\" is \"Billie Jean.\""
+  ],
+  "feedback": "Album in italics; song in quotes.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap031",
+  "sec": "titles",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "The {Titanic} sank in 1912.",
+  "options": [
+   "The {Titanic} sank in 1912.",
+   "The \"Titanic\" sank in 1912.",
+   "{The Titanic sank} in 1912.",
+   "The 'Titanic' sank in 1912."
+  ],
+  "feedback": "Ship names get italics.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap032",
+  "sec": "titles",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "We saw {The Starry Night} at the Museum of Modern Art.",
+  "options": [
+   "We saw {The Starry Night} at the Museum of Modern Art.",
+   "We saw \"The Starry Night\" at the Museum of Modern Art.",
+   "We saw {The Starry Night} at the {Museum of Modern Art}.",
+   "We saw \"The Starry Night\" at the \"Museum of Modern Art.\""
+  ],
+  "feedback": "The painting gets italics; the museum is just a place name.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap033",
+  "sec": "titles",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "I think the chapter titled \"The Ghost Returns\" is the scariest part.",
+  "options": [
+   "I think the chapter titled \"The Ghost Returns\" is the scariest part.",
+   "I think the chapter titled {The Ghost Returns} is the scariest part.",
+   "I think the chapter titled 'The Ghost Returns' is the scariest part.",
+   "I think the chapter titled The Ghost Returns is the scariest part."
+  ],
+  "feedback": "Chapters get quotation marks.",
+  "source": "172: Italics and Quotation Marks"
+ },
+ {
+  "id": "ap034",
+  "sec": "dialogue",
+  "question": "An indirect quotation:",
+  "correct": "reports what someone said without their exact words",
+  "options": [
+   "reports what someone said without their exact words",
+   "repeats a speaker's exact words inside a sentence",
+   "quotes a speaker who is never actually named",
+   "copies a quotation from another written source"
+  ],
+  "feedback": "Indirect quotations get no quotation marks.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap035",
+  "sec": "dialogue",
+  "question": "How should you punctuate: Your father said that he will drop you off at school on his way to work.",
+  "correct": "leave it as is; it is an indirect quotation",
+  "options": [
+   "leave it as is; it is an indirect quotation",
+   "put quotes around \"he will drop you off at school\"",
+   "put quotes around the whole sentence",
+   "put single quotes around \"on his way to work\""
+  ],
+  "feedback": "\"Said that\" reports the words; no quotation marks needed.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap036",
+  "sec": "dialogue",
+  "question": "How should you punctuate: Our history teacher told us that he wouldn't give us homework this weekend.",
+  "correct": "leave it as is",
+  "options": [
+   "leave it as is",
+   "put quotes around \"he wouldn't give us homework\"",
+   "put quotes around \"this weekend\"",
+   "put quotes around \"told us\""
+  ],
+  "feedback": "Indirect quotation, so no marks.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap037",
+  "sec": "dialogue",
+  "question": "In \"She said that the bus was late,\" which word signals an indirect quotation?",
+  "correct": "that",
+  "options": [
+   "that",
+   "said",
+   "bus",
+   "late"
+  ],
+  "feedback": "\"Said that ...\" usually introduces reported, not exact, words.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap038",
+  "sec": "dialogue",
+  "question": "Which sentence needs quotation marks added?",
+  "correct": "Mom called up the stairs, Dinner is ready!",
+  "options": [
+   "Mom called up the stairs, Dinner is ready!",
+   "Mom called up the stairs that dinner was ready.",
+   "Mom told us that dinner was finally ready.",
+   "Mom said dinner would be ready by six."
+  ],
+  "feedback": "Only the direct quotation (her exact words) needs marks: Mom called up the stairs, \"Dinner is ready!\"",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap039",
+  "sec": "dialogue",
+  "question": "Which direct quotation matches: Our history teacher told us that he wouldn't give us homework this weekend.",
+  "correct": "Our history teacher said, \"I won't give you homework this weekend.\"",
+  "options": [
+   "Our history teacher said, \"I won't give you homework this weekend.\"",
+   "Our history teacher said, \"He wouldn't give us homework this weekend.\"",
+   "Our history teacher said, \"I won't give us homework this weekend\".",
+   "Our history teacher said that \"I won't give you homework this weekend.\""
+  ],
+  "feedback": "A direct quote uses the speaker's own words and pronouns, with no \"that.\"",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap040",
+  "sec": "dialogue",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "\"That building over there,\" he said, \"is the tallest building in the city.\"",
+  "options": [
+   "\"That building over there,\" he said, \"is the tallest building in the city.\"",
+   "\"That building over there,\" he said, \"Is the tallest building in the city.\"",
+   "\"That building over there\", he said, \"is the tallest building in the city\".",
+   "\"That building over there,\" he said, is the tallest building in the city.\""
+  ],
+  "feedback": "Both parts of a split quote get their own marks; the comma and period go inside.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap041",
+  "sec": "dialogue",
+  "question": "In \"That building over there,\" he said, \"is the tallest building in the city,\" why is \"is\" lowercase?",
+  "correct": "the quote continues the same sentence",
+  "options": [
+   "the quote continues the same sentence",
+   "\"is\" is a verb, and verbs aren't capitalized",
+   "the speaker is not named until later",
+   "only the first quote ever gets a capital"
+  ],
+  "feedback": "An interrupted sentence resumes in lowercase.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap042",
+  "sec": "dialogue",
+  "question": "Which is punctuated correctly?",
+  "correct": "\"I'm tired,\" she said. \"Let's go home.\"",
+  "options": [
+   "\"I'm tired,\" she said. \"Let's go home.\"",
+   "\"I'm tired,\" she said, \"let's go home.\"",
+   "\"I'm tired\" she said. \"Let's go home.\"",
+   "\"I'm tired,\" she said. \"let's go home.\""
+  ],
+  "feedback": "Two complete sentences: end the first after the tag and capitalize the second.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap043",
+  "sec": "dialogue",
+  "question": "In American usage, commas and periods at the end of a quotation go:",
+  "correct": "inside the closing quotation mark",
+  "options": [
+   "inside the closing quotation mark",
+   "outside the closing quotation mark",
+   "inside only at the end of a sentence",
+   "outside when the quote is a title"
+  ],
+  "feedback": "Always inside: \"Ready,\" she said.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap044",
+  "sec": "dialogue",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "Did you hear your grandmother say \"happy birthday\"?",
+  "options": [
+   "Did you hear your grandmother say \"happy birthday\"?",
+   "Did you hear your grandmother say \"happy birthday?\"",
+   "Did you hear your grandmother say, happy birthday?",
+   "Did you hear your grandmother say {happy birthday}?"
+  ],
+  "feedback": "The whole sentence is the question, not \"happy birthday,\" so the ? goes outside.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap045",
+  "sec": "dialogue",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "Mr. Harrison asked, \"Have you finished?\"",
+  "options": [
+   "Mr. Harrison asked, \"Have you finished?\"",
+   "Mr. Harrison asked, \"Have you finished\"?",
+   "Mr. Harrison asked \"Have you finished?\".",
+   "Mr. Harrison asked, \"have you finished?\""
+  ],
+  "feedback": "The quoted words are the question, so the ? goes inside.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap046",
+  "sec": "dialogue",
+  "question": "A question mark or exclamation point goes inside the closing quotation mark when:",
+  "correct": "it belongs to the quoted words",
+  "options": [
+   "it belongs to the quoted words",
+   "it belongs to the whole sentence",
+   "the quotation is a title of a song",
+   "the speaker's name comes first"
+  ],
+  "feedback": "Inside if it's part of the quote; outside if it's part of the whole sentence.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap047",
+  "sec": "dialogue",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "Coach yelled, \"Run!\"",
+  "options": [
+   "Coach yelled, \"Run!\"",
+   "Coach yelled, \"Run\"!",
+   "Coach yelled \"run!\"",
+   "Coach yelled, Run!"
+  ],
+  "feedback": "Comma after the tag, capital first word, ! inside since it belongs to the quote.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap048",
+  "sec": "dialogue",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "She said, \"We leave at noon.\"",
+  "options": [
+   "She said, \"We leave at noon.\"",
+   "She said, \"we leave at noon.\"",
+   "She said \"We leave at noon\".",
+   "She said, We leave at noon."
+  ],
+  "feedback": "Capitalize the first word of a full-sentence quote; the period goes inside.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap049",
+  "sec": "dialogue",
+  "question": "Colons and semicolons that follow a quotation go:",
+  "correct": "outside the closing quotation mark",
+  "options": [
+   "outside the closing quotation mark",
+   "inside the closing quotation mark",
+   "inside only after a title",
+   "outside only after a question"
+  ],
+  "feedback": "Unlike commas and periods: He called it \"a mess\"; nobody argued.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap050",
+  "sec": "dialogue",
+  "question": "In dialogue with two characters, you start a new paragraph:",
+  "correct": "each time the speaker changes",
+  "options": [
+   "each time the speaker changes",
+   "only when a new scene begins",
+   "after every third quotation",
+   "only when the tag comes first"
+  ],
+  "feedback": "New speaker, new paragraph.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap051",
+  "sec": "dialogue",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "\"Hannah, have you read Maya Angelou's poem 'Phenomenal Woman'?\" Mr. Harrison asked.",
+  "options": [
+   "\"Hannah, have you read Maya Angelou's poem 'Phenomenal Woman'?\" Mr. Harrison asked.",
+   "\"Hannah, have you read Maya Angelou's poem \"Phenomenal Woman\"?\" Mr. Harrison asked.",
+   "\"Hannah, have you read Maya Angelou's poem 'Phenomenal Woman?'\" Mr. Harrison asked.",
+   "\"Hannah, have you read Maya Angelou's poem 'Phenomenal Woman'?,\" Mr. Harrison asked."
+  ],
+  "feedback": "Single quotes for the poem inside his quote; the ? belongs to his question, not the title, and replaces the comma.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap052",
+  "sec": "dialogue",
+  "question": "A poem title that appears inside someone's spoken quotation goes in:",
+  "correct": "single quotation marks",
+  "options": [
+   "single quotation marks",
+   "quotation marks",
+   "italics",
+   "no marks"
+  ],
+  "feedback": "A quotation (or short title) inside a quotation uses single marks.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap053",
+  "sec": "dialogue",
+  "question": "In \"Have you read 'Phenomenal Woman'?\" Mr. Harrison asked, why is there no comma before Mr. Harrison?",
+  "correct": "the question mark takes the comma's place",
+  "options": [
+   "the question mark takes the comma's place",
+   "commas never come after a quotation",
+   "the tag comes after the quotation",
+   "the title already ends the quotation"
+  ],
+  "feedback": "End punctuation like ? or ! replaces the comma before the tag.",
+  "source": "173: Inserting Quotation Marks"
+ },
+ {
+  "id": "ap054",
+  "sec": "dialogue",
+  "question": "Which sentence is punctuated correctly?",
+  "correct": "Jen said, \"My favorite song is 'Yesterday.'\"",
+  "options": [
+   "Jen said, \"My favorite song is 'Yesterday.'\"",
+   "Jen said, \"My favorite song is \"Yesterday.\"\"",
+   "Jen said, \"My favorite song is {'Yesterday.'}\"",
+   "Jen said, 'My favorite song is \"Yesterday.\"'"
+  ],
+  "feedback": "Double marks outside, single marks for the title inside.",
+  "source": "173: Inserting Quotation Marks"
+ }
+]
